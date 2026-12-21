@@ -3,6 +3,6 @@
 (async()=>{
   const out=[];
   for(let i=1;i<=22;i++){const n=String(i).padStart(2,'0');const b=await (await fetch('photos/'+n+'.jpg')).arrayBuffer();out.push({name:n+'.jpg',buf:b});}
-  if(window.opener){window.opener.postMessage({hidePhotos:out},'https://www.cian.ru',out.map(o=>o.buf));document.body.textContent='ok';}
+  const t=window.opener||(window.parent!==window?window.parent:null);if(t){t.postMessage({hidePhotos:out},'https://www.cian.ru',out.map(o=>o.buf));document.body.textContent='ok';}
 })();
 </script></body></html>
