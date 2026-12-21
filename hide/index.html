@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
 <title>Квартира с видом на Москва-Сити, HIDE Park Lane — Екатерина Михайлова</title>
 <meta name="description" content="Квартира 50 м² на 32-м этаже, HIDE, башня Park Lane. Вид на Москва-Сити, индивидуальный дизайн интерьера, мебель и техника. Продажа 45 000 000 ₽, аренда 230 000 ₽ в месяц.">
 <meta property="og:title" content="Квартира с видом на Москва-Сити — HIDE, Park Lane">
@@ -12,13 +13,13 @@
 <meta property="og:type" content="website">
 <meta name="claude:search" content="Презентация квартиры для собственника перед размещением объявлений о продаже и аренде. Минималистичный лендинг с крупными фото, ключевыми цифрами, сеткой фотографий с полноэкранным просмотром, текстами двух объявлений и сравнением цены с рынком. Похоже на страницу объекта у девелопера или в брокерском агентстве.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&subset=cyrillic&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f0f);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e7e7e7,#262626);--soft:light-dark(#f4f3f1,#181818);--acc:light-dark(#9a7b4f,#c9a774)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#FAF9F6;--ink:#242424;--mute:#6f6b65;--line:#e4e0d9;--soft:#f2efe9;--acc:#242424}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-weight:600;letter-spacing:-.025em;line-height:1.08;margin:0}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:0;line-height:1.08;margin:0}
+a[href^="tel"],a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important;font:inherit!important}
 .wrap{max-width:1240px;margin:0 auto;padding-inline:24px}
 img{display:block}
 .lbl{font-size:13px;color:var(--mute);font-weight:500}
@@ -35,23 +36,23 @@ img{display:block}
 
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;padding-block:56px 36px}
-.hero h1{font-size:clamp(38px,5.6vw,72px)}
+.hero h1{font-size:clamp(40px,6.2vw,80px)}
+.hero .hsub{color:var(--ink);font-size:17px;line-height:1.7;margin:0 0 28px;max-width:none}
 .hero p{color:var(--mute);font-size:18px;max-width:40ch;margin:0}
 .price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;justify-self:end;width:100%;max-width:520px}
-.price div{border-top:2px solid var(--ink);padding-top:14px}
-.price b{display:block;white-space:nowrap;font-size:clamp(22px,3vw,36px);font-weight:600;letter-spacing:-.02em;line-height:1.15;margin-top:4px}
+.price div{border-top:1px solid var(--ink);padding-top:14px}
+.price b{display:block;white-space:nowrap;font-family:Manrope,sans-serif;font-size:clamp(22px,2.6vw,32px);font-weight:500;color:var(--ink);letter-spacing:-.01em;line-height:1.15;margin-top:4px}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);gap:28px}.price{justify-self:start}}
 </style>
 <section class="wrap hero">
   <div>
-    <p class="lbl" style="margin-bottom:16px">Продажа и аренда · Раменки, Москва</p>
     <h1>Квартира с видом на Москва‑Сити</h1>
   </div>
   <div>
-    <p style="margin-bottom:28px">Жилой комплекс HIDE, башня Park Lane. 50&nbsp;м² на 32‑м этаже. Индивидуальный дизайн интерьера, полная комплектация мебелью и бытовой техникой.</p>
+    <p class="hsub">HIDE · Park Lane<br>50&nbsp;м² · 32‑й этаж · Дизайнерский интерьер</p>
     <div class="price">
       <div><span class="lbl">Продажа</span><b>45&nbsp;000&nbsp;000&nbsp;₽</b></div>
-      <div><span class="lbl">Аренда</span><b>230&nbsp;000&nbsp;₽ <small style="font-size:.5em;font-weight:500">в&nbsp;месяц</small></b></div>
+      <div><span class="lbl">Аренда, в&nbsp;месяц</span><b>230&nbsp;000&nbsp;₽</b></div>
     </div>
   </div>
 </section>
@@ -68,7 +69,7 @@ img{display:block}
 .spec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
 .spec div{padding-block:28px;padding-right:16px}
 .spec div+div{padding-left:24px;border-left:1px solid var(--line)}
-.spec b{display:block;font-size:clamp(26px,3.2vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.spec b{display:block;font-size:clamp(24px,2.8vw,34px);font-weight:500;letter-spacing:-.01em;line-height:1.1}
 @media(max-width:760px){.spec{grid-template-columns:repeat(2,minmax(0,1fr))}.spec div:nth-child(3){border-left:0;padding-left:0}.spec div:nth-child(n+3){border-top:1px solid var(--line)}}
 </style>
 <section class="wrap spec">
@@ -80,7 +81,7 @@ img{display:block}
 
 <style>
 .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding-block:56px}
-.why h3{font-size:24px;margin:0}
+.why h3{font-size:clamp(22px,2.2vw,28px);margin:0}
 .why p{margin:0;color:var(--mute)}
 .why span{display:block;width:28px;height:2px;background:var(--acc);margin-bottom:18px}
 @media(max-width:820px){.why{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:52px}}
@@ -100,10 +101,10 @@ img{display:block}
 .grid .w{grid-column:span 2;grid-row:span 2}
 .grid .t{grid-row:span 2}
 .more{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px;flex-wrap:wrap}
-.more h2{font-size:clamp(28px,3.4vw,44px)}
-.btn{min-height:46px;padding:0 22px;border-radius:99px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:600 15px Manrope,sans-serif;cursor:pointer}
+.more h2{font-size:clamp(34px,4vw,52px)}
+.btn{min-height:44px;padding:0 20px;border-radius:99px;border:1px solid var(--ink);background:none;color:var(--ink);font:500 15px Manrope,sans-serif;cursor:pointer}
 .btn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:42vw}.grid .t,.grid .w{grid-row:span 1;grid-column:span 1}.grid button:first-child{grid-column:span 2;grid-row:span 2}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:42vw}.grid .t,.grid .w{grid-row:span 1;grid-column:span 1}.grid button:first-child{grid-column:span 2;grid-row:span 2}.grid button:last-child{grid-column:span 2}}
 </style>
 <section class="wrap" style="padding-bottom:80px">
   <div class="more"><h2>Квартира</h2><button class="btn" data-i="0">Все фото · 22</button></div>
@@ -115,7 +116,7 @@ img{display:block}
 .view .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:24px}
 .view button{all:unset;cursor:zoom-in;display:block}
 .view img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.view h2{font-size:clamp(28px,3.4vw,44px)}
+.view h2{font-size:clamp(34px,4vw,52px)}
 .view .cap{display:flex;justify-content:space-between;padding-top:10px;font-size:14px}
 @media(max-width:700px){.view .two{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -131,43 +132,26 @@ img{display:block}
 
 <style>
 .about{padding-block:80px 0}
-.about h2{font-size:clamp(28px,3.4vw,44px)}
-.about .lead{color:var(--mute);font-size:18px;max-width:62ch;margin:14px 0 36px}
-.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px}
-.feat div{border-top:2px solid var(--ink);padding-top:16px}
-.feat h3{font-size:19px;letter-spacing:-.01em;margin:0 0 8px}
-.feat p{margin:0;color:var(--mute);font-size:15px}
-.pl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;margin-top:48px;background:var(--soft);padding:32px}
-.pl h3{font-size:clamp(22px,2.4vw,28px)}
-.pl p{margin:0}
-@media(max-width:900px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.feat{grid-template-columns:minmax(0,1fr)}.pl{grid-template-columns:minmax(0,1fr);gap:12px;padding:24px}}
+.about .box{border-top:1px solid var(--ink);padding-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px}
+.about h2{font-size:clamp(34px,4vw,52px)}
+.about p{margin:0;font-size:18px;line-height:1.7;max-width:62ch}
+@media(max-width:700px){.about{padding-block:44px 0}.about .box{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:18px}.about p{font-size:16px}}
 </style>
 <section class="wrap about">
-  <h2>О жилом комплексе HIDE</h2>
-  <p class="lead">HIDE — комплекс премиум-класса девелопера Dominanta, реализованный совместно с MR Group. Три 41-этажные башни высотой 150 м в Раменках, на 1-м Сетуньском проезде. Комплекс введён в эксплуатацию.</p>
-  <div class="feat">
-    <div><h3>Архитектура</h3><p>Концепция бюро ADM. Фасады из стекла и анодированного алюминия, нижние этажи облицованы натуральным камнем. У каждой башни — Park Lane, River Side и West Dale — своё цветовое решение. Проект стал победителем премии Urban 2024 в номинации «Жилой комплекс года с лучшей архитектурой».</p></div>
-    <div><h3>Расположение</h3><p>Рядом заказник «Долина реки Сетунь», Воробьёвы горы, Нескучный сад и парк Горького. До метро «Кутузовская» около 3 км, до Третьего транспортного кольца и Кутузовского проспекта — несколько минут на автомобиле.</p></div>
-    <div><h3>Лобби</h3><p>Центральное лобби с лобби-баром спроектировала студия Sundukovy Sisters (S+S). Интерьеры общественных зон — бюро Лейлы Улуханлы и Олега Клодта.</p></div>
-    <div><h3>Инфраструктура</h3><p>Общественные пространства Life Space для работы, чтения, тренировок и встреч с друзьями. В доме реализованы системы «умный дом» и «умная квартира».</p></div>
-    <div><h3>Территория</h3><p>Закрытый двор, огороженный живой изгородью: зоны отдыха и прогулок, площадки для детей разного возраста, спортивные пространства. Из комплекса предусмотрен выход в долину реки Сетунь.</p></div>
-    <div><h3>Безопасность и паркинг</h3><p>Многоуровневая система безопасности и круглосуточное видеонаблюдение. Двухуровневый подземный паркинг на 684 машино-места и 29 мест для мотоциклов. Каждое место оборудовано зарядкой для электромобиля, въезд — по распознаванию номера.</p></div>
-  </div>
-  <div class="pl">
-    <h3>Башня Park Lane</h3>
-    <p>Park Lane расположена в глубине территории и окружена зеленью двора — в стороне от проездов, что обеспечивает приватность. Лобби башни оформлено бюро Олега Клодта. С 32-го этажа, на котором находится квартира, открывается вид на Москва-Сити.</p>
+  <div class="box">
+    <h2>HIDE</h2>
+    <p>Премиальный жилой комплекс в Раменках с архитектурой бюро ADM. Закрытая благоустроенная территория, дизайнерские лобби, клубные пространства для жителей и двухуровневый подземный паркинг. В непосредственной близости — природный заказник «Долина реки Сетунь».</p>
   </div>
 </section>
 
 <style>
 .ads{padding-block:80px}
-.ads>h2{font-size:clamp(28px,3.4vw,44px);margin-bottom:28px}
+.ads>h2{font-size:clamp(34px,4vw,52px);margin-bottom:28px}
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
-.ad{border-top:2px solid var(--ink);padding-top:20px}
-.ad .pr{font-size:30px;font-weight:600;letter-spacing:-.02em;margin:4px 0 14px}
+.ad{border-top:1px solid var(--ink);padding-top:20px}
+.ad .pr{font-family:Manrope,sans-serif;font-size:clamp(22px,2.6vw,32px);font-weight:500;color:var(--ink);letter-spacing:-.01em;margin:4px 0 14px}
 .ad h3{font-size:21px;line-height:1.25;letter-spacing:-.01em;margin-bottom:12px}
-.ad h4{font-size:14px;font-weight:700;margin:22px 0 6px}
+.ad h4{font-size:14px;font-weight:600;margin:22px 0 6px}
 .ad p{margin:8px 0}
 .ad ul{margin:0;padding:0;list-style:none}
 .ad li{padding:7px 0;border-bottom:1px solid var(--line)}
@@ -178,10 +162,10 @@ img{display:block}
   <div class="cols">
   <article class="ad" id="sale">
     <span class="lbl">Объявление 1 · Продажа</span>
-    <div class="pr">45 000 000 ₽</div>
+    <div class="pr">45&nbsp;000&nbsp;000&nbsp;₽</div>
     <p>К продаже предлагается квартира с дизайнерским ремонтом в премиальном жилом комплексе HIDE, башня Park Lane.</p>
     <p>Квартира расположена на 32-м этаже. Из панорамных окон открывается прекрасный вид на Москва-Сити.</p>
-    <p>HIDE — три 41-этажные башни премиум-класса от Dominanta и MR Group в Раменках, рядом с заказником «Долина реки Сетунь» и Воробьёвыми горами. Закрытая благоустроенная территория, лобби по проекту студии Sundukovy Sisters и бюро Олега Клодта, пространства Life Space для жителей, двухуровневый подземный паркинг. Башня Park Lane расположена в глубине территории, в окружении зелени двора.</p>
+    <p>HIDE — премиальный комплекс в Раменках: закрытая благоустроенная территория, дизайнерские лобби, клубные пространства для жителей и подземный паркинг. Рядом — заказник «Долина реки Сетунь».</p>
     <p>На площади 50 м² предусмотрены кухня-гостиная с барной стойкой, изолированная спальня, ванная комната и прихожая со встроенными системами хранения.</p>
     <p>Ремонт выполнен для собственного проживания, с особым вниманием к деталям. Интерьер оформлен в светлых оттенках с золотистыми акцентами, фактурой мрамора и дерева. Отдельное внимание уделено декоративному освещению и подбору мебели.</p>
     <p>Кухня оборудована встроенной бытовой техникой итальянского бренда Smeg. В квартире предусмотрены телевизоры, стиральная машина, вместительные встроенные шкафы.</p>
@@ -192,10 +176,10 @@ img{display:block}
 
   <article class="ad" id="rent">
     <span class="lbl">Объявление 2 · Аренда</span>
-    <div class="pr">230 000 ₽ в месяц</div>
+    <div class="pr">230&nbsp;000&nbsp;₽ в&nbsp;месяц</div>
     <p>Впервые предлагается в долгосрочную аренду квартира с дизайнерским ремонтом в жилом комплексе HIDE, башня Park Lane.</p>
     <p>32-й этаж, панорамные окна с видом на Москва-Сити.</p>
-    <p>HIDE — комплекс премиум-класса от Dominanta и MR Group в Раменках, рядом с долиной реки Сетунь и Воробьёвыми горами. Закрытый двор, дизайнерские лобби, пространства Life Space для жителей, подземный паркинг. Башня Park Lane расположена в глубине территории, в окружении зелени.</p>
+    <p>HIDE — премиальный комплекс в Раменках: закрытая благоустроенная территория, дизайнерские лобби, клубные пространства для жителей и подземный паркинг. Рядом — заказник «Долина реки Сетунь».</p>
     <p>Функциональная планировка включает кухню-гостиную с барной стойкой, отдельную спальню с двуспальной кроватью, ванную комнату и прихожую со встроенными шкафами.</p>
     <p>Ремонт выполнялся для собственного проживания. Квартира полностью меблирована и оснащена необходимой бытовой техникой, включая встроенную технику Smeg.</p>
     <p>Особенно красивый вид из окон открывается в вечернее время.</p>
@@ -263,5 +247,21 @@ lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Mat
 
 }
 </script>
+<style>
+@media(max-width:600px){
+.wrap,.coverw{padding-inline:18px}
+.bar{padding-block:14px;font-size:13px}.bar .lbl{font-size:12px;text-align:right}
+.hero{padding-block:28px 22px;gap:18px}
+.hero .hsub{font-size:15px;margin-bottom:18px}
+.cover{height:auto;aspect-ratio:4/5}
+.spec div{padding-block:18px}
+.why{padding-block:32px;gap:14px}
+section.wrap[style*="padding-bottom:80px"]{padding-bottom:44px!important}
+.view{padding-block:44px}
+.ads{padding-block:44px}
+.cols{gap:36px}
+footer{padding-block:28px 36px}
+}
+</style>
 </body>
 </html>
